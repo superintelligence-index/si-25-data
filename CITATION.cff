@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "ASI SI - SI-25 dataset"
+type: dataset
+abstract: "ASI SI Open Data: the SI-25 dataset from ASI SI, the Superintelligence Index."
+authors:
+  - name: "ASI SI"
+license: CC-BY-4.0
+date-released: 2026-12-27
+url: "https://github.com/superintelligence-index/si-25-data"
+repository-code: "https://github.com/superintelligence-index/si-25-data"
+keywords:
+  - ASI SI
+  - SI-25
+  - Superintelligence Index
+  - open data
